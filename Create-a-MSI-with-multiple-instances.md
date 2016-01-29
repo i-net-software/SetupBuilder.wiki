@@ -19,3 +19,25 @@ If you need different naming rules then you need to set your own multiple instan
     }
 
 The [default script](https://github.com/i-net-software/SetupBuilder/blob/master/src/com/inet/gradle/setup/msi/MultiInstance.vbs) can you use as basis.
+
+### Shortcuts and services
+If you install different instances then the shortcuts and service must have also different names. For a service you must change the id and the displayName. You can do this with placeholders like:
+
+    setupBuilder {
+        // declare a service for all platforms
+        service {
+            id = "MyService"
+        }
+     }
+     msi {
+         doFirst { 
+             // patch the service for the instance only for Windows
+             setupBuilder.services[0].displayName = '[ProductName] Server'
+             setupBuilder.services[0].id = '[ProductName]'
+             // create a shortcut on Windows platform with placholder
+             setupBuilder.desktopStarter {
+                 displayName = '[ProductName]'
+                 executable = "MyApp.exe"
+             }
+         }
+     }
