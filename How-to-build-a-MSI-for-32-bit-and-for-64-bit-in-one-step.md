@@ -20,4 +20,4 @@ You can solve this with the follow sample:
        // settings for both platforms
     }
 
-You can run this then with: gradle msi msi32 uploadArchives
+You can run this then with: `gradle msi msi32 uploadArchives`
