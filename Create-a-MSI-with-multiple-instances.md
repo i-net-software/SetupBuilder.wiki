@@ -1,7 +1,7 @@
 By default a MSI installer can installed only once. If you try to install a second instance then this is like an update and the previous installation will be removed. If you want create a multiple instances MSI installer with WIX toolset then it is very complicated.
 
 ### Multiple instances
-With SetupBuilder this is very easy. You need only to set the count of possible instances:
+With Gradle and SetupBuilder this is very easy. You need only to set the count of possible instances:
 
     msi {
         multiInstanceCount = 100
