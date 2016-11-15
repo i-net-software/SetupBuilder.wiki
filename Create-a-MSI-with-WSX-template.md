@@ -1,7 +1,7 @@
 The Wix Toolset has many more features as the Gradle Setup Builder Plugin. Or you want change some default behavior of SetupBuilder.
 
     msi {
-      template = "${projectdir}/template.wsx"
+      wxsTemplate = "${projectdir}/template.wsx"
     }
 
 The template file can look like:
