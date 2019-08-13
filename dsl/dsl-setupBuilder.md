@@ -92,11 +92,11 @@ This is the recommended way.
 
 These options define a specific program that can be launched. It usually has different settings (but the same settings) than the default `setupBuilder` offers. Options not explicitly set will be reused from the `setupBuilder` definition.
 
-Please have a look at the documentation at [of the `desktopStarter`](./dsl-desktopStarter).
+Please have a look at the documentation at [of the `desktopStarter`](dsl-desktopStarter).
 
 
 ## Property: `service`
 
 These options define a specific program that can be launched. It usually has different settings (but the same settings) than the default `setupBuilder` offers. Options not explicitly set will be reused from the `setupBuilder` definition.
 
-Please have a look at the documentation at [of the `desktopStarter`](./dsl-desktopStarter).
+Please have a look at the documentation at [of the `desktopStarter`](dsl-desktopStarter).
