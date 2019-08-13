@@ -9,7 +9,6 @@ The DSL has the following default tasks:
   * `msi {}` [Windows platform task](DSL-of-Windows-Builder)
 
   * `dmg {}` [macOS platform task](DSL-of-macOS-Builder)
-    * `bundleApp {}` [macOS platform application builder task](DSL-of-Application-Bundler)
 
   * `deb {}` [Debian and Ubuntu platform task](DSL-of-Debian-Builder)
 

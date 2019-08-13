@@ -43,7 +43,7 @@ dmg {
 The following additional options are available to the `dmg` task:
 
 ```javascript
-deb {
+dmg {
 
     // a background image used for the `.dmg` file
     backgroundImage = "background.png"
