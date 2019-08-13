@@ -122,3 +122,15 @@ i18n {
 ### Property: `protocolHandler`
 
 The setup allows to define extra applications as protocol handlers. They are exactly the same as [the desktopStarter](DSL-of-desktopStarter) except for the following properties: `mimeTypes`, `categories`, `location` and `documentType`.
+
+### Property: `launch4j`
+
+The `launch4j` property can be used multiple times to create binaries. The property re-uses  the same properties as [the desktopStarter](DSL-of-desktopStarter) and adds the following:
+
+```javascript
+launch4j {
+
+    // optional, request the given execution level, defaults to "requireAdministrator"
+    requestedExecutionLevel = "requireAdministrator"
+}
+```
