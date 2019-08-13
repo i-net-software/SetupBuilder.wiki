@@ -40,7 +40,7 @@ rpm {
 The following additional options are available to the `rpm` task:
 
 ```javascript
-deb {
+rpm {
 
     // optional, true (default) to indicate that this package is compatible with its predecessor
     backwardCompatible = true
