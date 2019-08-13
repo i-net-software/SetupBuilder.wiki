@@ -6,7 +6,7 @@ The DSL has the following default tasks:
 
   * `setupBuilder {}` [basic setup](DSL-of-setupBuilder)
 
-  * `msi {}` and `msi32 {}` [Windows platform task](DSL-of-Windows-Builder)
+  * `msi {}` [Windows platform task](DSL-of-Windows-Builder)
 
   * `dmg {}` [macOS platform task](DSL-of-macOS-Builder)
     * `bundleApp {}` [macOS platform application builder task](DSL-of-Application-Bundler)

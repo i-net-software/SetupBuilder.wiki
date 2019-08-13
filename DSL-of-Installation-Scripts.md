@@ -1,7 +1,7 @@
 Custom scripts are allowed at certain stages of the build process. They can be configured as followed:
 
 ```javascript
-[msi, msi32, dmg, deb rpm] {
+[msi, dmg, deb rpm] {
 
     // add a script to the pre-installation phase. Can be set multiple times
     preinst = "<script>"
