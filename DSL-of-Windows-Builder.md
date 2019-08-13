@@ -73,7 +73,7 @@ signtool {
     // the password of the certificate store
     password = "123456"
     
-    // the certificate signature reuired for the /sha1 paramter of the signtool
+    // the certificate signature reuired for the /sha1 parameter of the signtool
     sha1 = "<signature>"
     
     // set a list of timestamp servers used for signing
