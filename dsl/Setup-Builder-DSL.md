@@ -1,5 +1,3 @@
-#Setup Builder DSL
-
 This page describes the task DSL of the main component of the Setup Builder. The `setupBuilder` is an extension of the `CopySpec` and `CopySpecSource` definitions of gradle, thus supporting the source input of them.
 
 Basic Setup Builder options that apply to the `setupBuilder` main task and certain sub-areas:
@@ -92,11 +90,11 @@ This is the recommended way.
 
 These options define a specific program that can be launched. It usually has different settings (but the same settings) than the default `setupBuilder` offers. Options not explicitly set will be reused from the `setupBuilder` definition.
 
-Please have a look at the documentation at [of the `desktopStarter`](dsl-desktopStarter).
+Please have a look at the documentation at [of the `desktopStarter`](desktopStarter-DSL).
 
 
 ## Property: `service`
 
 These options define a specific program that can be launched. It usually has different settings (but the same settings) than the default `setupBuilder` offers. Options not explicitly set will be reused from the `setupBuilder` definition.
 
-Please have a look at the documentation at [of the `desktopStarter`](dsl-desktopStarter).
+Please have a look at the documentation at [of the `desktopStarter`](desktopStarter-DSL).

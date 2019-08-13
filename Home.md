@@ -6,15 +6,15 @@ The actual capacity of support and capabilites differs depending on the platform
 
 The DSL has the following default tasks:
 
-  * `setupBuilder {}` [basic setup](dsl-setupBuilder)
+  * `setupBuilder {}` [basic setup](Setup-Builder-DSL)
 
-  * `msi {}` and `msi32 {}` [Windows platform task](dsl-windows-builder)
+  * `msi {}` and `msi32 {}` [Windows platform task](Windows-Builder-DSL)
 
-  * `dmg {}` [macOS platform task](dsl-macos-builder)
-    * `bundleApp {}` [macOS platform application builder task](dsl-appbundler-builder)
+  * `dmg {}` [macOS platform task](macOS-Builder-DSL)
+    * `bundleApp {}` [macOS platform application builder task](Application-Bunlder-DSL)
 
-  * `deb {}` [Debian and Ubuntu platform task](dsl-debian-builder)
+  * `deb {}` [Debian and Ubuntu platform task](Debian-Builder-DSL)
 
-  * `rpm {}` [Suse and RedHat platform task](dsl-rpm-builder)
+  * `rpm {}` [Suse and RedHat platform task](RPM-Builder-DSL)
 
-Please [have a look at the DSL](dsl-setupBuilder) the plugin provides for more information.
+Please [have a look at the DSL](Setup-Builder-DSL) the plugin provides for more information.
