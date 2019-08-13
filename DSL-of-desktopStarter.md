@@ -1,5 +1,3 @@
-# desktopStarter DSL
-
 A `desktopStarter` is an application. It can be a single standolone desktop app, a shortcut from the program menu or a special `runAfter {}` or `runBeforeUninstall {}` application of the setup.
 
 Desktop Starters can usually be defined multiple times.

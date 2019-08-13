@@ -1,5 +1,3 @@
-# Service DSL
-
 Services are daemonized programs usually running in the system scope.
 
 It is recommended to have only one service per application installation package.
