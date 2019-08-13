@@ -1,5 +1,3 @@
-# Setup Builder
-
 The Setup Builder Gradle Plugin allows to bundle Java (or other) software into platform specific installer formats. It supports Windows `.msi`, Debian/Ubuntu `.deb`, Suse/RedHat `.rpm` and macOS `.dmg` style installer.
 
 The actual capacity of support and capabilites differs depending on the platform.
