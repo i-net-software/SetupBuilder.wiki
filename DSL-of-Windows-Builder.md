@@ -68,7 +68,7 @@ The `signtool` property allows to set up the information required for signing th
 signtool {
 
     // the certificate store / file
-    certificate = "certificate.voya"
+    certificate = "certificate.p12"
     
     // the password of the certificate store
     password = "123456"
@@ -76,7 +76,7 @@ signtool {
     // the certificate signature reuired for the /sha1 parameter of the signtool
     sha1 = "<signature>"
     
-    // set a list of timestamp servers used for signing
+    // set a list of alternative timestamp servers used for signing
     timestamp = [ "timestamp.server.com", "timestamp.server2.com" ]
 }
 ```
