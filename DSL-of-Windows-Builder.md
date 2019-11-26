@@ -53,6 +53,12 @@ msi {
     
     // add multiple desktop starter to handle the given protocol
     protocolHandler { ... }
+
+    // add extra wxs files for external fragments like custom ui elements
+    // See setupBuilder.gradle under testBuilds directory for sample usage of dialog defined as external fragment.
+    external file('fragmentDlg.wxs')
+    // or
+    externals = [file('fragmentDlg_2.wxs'), file('fragmentDlg_1.wxs')]
 }
 ```
 
