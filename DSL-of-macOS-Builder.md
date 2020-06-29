@@ -2,7 +2,7 @@ The `dmg` task is responsible for building Debian packages using Setup Builder.
 
 The following options are available to the `dmg` task:
 
-```javascript
+```gradle
 dmg {
 
     // Sets the installation root of the software application
@@ -42,7 +42,7 @@ dmg {
 
 The following additional options are available to the `dmg` task:
 
-```javascript
+```gradle
 dmg {
 
     // a background image used for the `.dmg` file
@@ -85,7 +85,7 @@ dmg {
 }
 ```
 
-To allow even more customization during installation you can use several installation script entry points. Please have a look at [the specifc documentation](DSL-of-Installation-Scripts).
+To allow even more customization during installation you can use several installation script entry points. Please have a look at [the specific documentation](DSL-of-Installation-Scripts).
 
 ## Hints
 
@@ -93,7 +93,7 @@ To allow even more customization during installation you can use several install
 
 The properties can be defined multiple times and represent localized files with the following structure:
 
-```javascript
+```gradle
 {
     // Language of the given resource
     locale = "en"
@@ -103,12 +103,12 @@ The properties can be defined multiple times and represent localized files with 
 }
 ```
 
-### Property: `codesign`
+### Property: `codeSign`
 
-The `codesign` property is required to set up proper code signing information to ensure the software will be installed and runs correctly at targetet macOS distributions.
+The `codeSign` property is required to set up proper code signing information to ensure the software will be installed and runs correctly at targetet macOS distributions.
 
-```javascript
-codesign {
+```gradle
+codeSign {
 
     // the "Common Name" part of the certificate
     identity = "Application Developer"
