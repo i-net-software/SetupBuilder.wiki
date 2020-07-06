@@ -4,52 +4,21 @@ The following options are available to the `dmg` task:
 
 ```gradle
 dmg {
-
-    // Sets the installation root of the software application
-    // defaults to /usr/share/{setupBuilder.application}
-    installationRoot = "/usr/share/my-application"
-    
-    // defines a file that will be stored in /etc/default/{serviceName}
-    // ususally contains default information for the service starter.
-    defaultServiceFile = "default-service.txt" 
-    
-    // a script that will be included into the default service starter script
-    additionalServiceScript = "<script>"
-    
-    // true (default), if the default service (aka the first service defined)
-    // should start after installation
-    startDefaultService = false
-    
     // The user the services will be executed with, defaults to root
     daemonUser = "root" 
-    
-    // Architecture of the installer, defaults to "all"
-    architecture = "all"
-    
-    // List of recommended software components to install along the application
-    recommends = "java | python3"
-    
-    // List of software components the application depends on
-    depends = "java | python3"
-    
-    // the section is alike the category, defaults to "Application/Productivity"
-    section = "Application/Productivity"
-    
-    // sets the homepage of the vendor for this application
-    homepage = "https://www.inetsoftware.de"
-}
-```
 
-The following additional options are available to the `dmg` task:
-
-```gradle
-dmg {
+    // optional, sets an application identifier for the DMG builder.
+    // It is being used as ID in the Info.plist
+    applicationIdentifier = "com.acme.App"
 
     // a background image used for the `.dmg` file
     backgroundImage = "background.png"
     
     // the background image used in hte `.pkg` installer file
     setupBackground = "setup.png"
+
+    // the background image used in hte `.pkg` installer file for dark mode
+    setupDarkBackground = "setup.png"
     
     // optional, the icon of the `.pkg` installer file
     setupIcon = "setup.icns
@@ -62,9 +31,16 @@ dmg {
     
     // optional, sets the `.dmg` window height
     windowHeight = 300
+
+    // optional, width correction of the `.dmg` window
+    // this may be needed if there is a background-image
+    // set which does not take the borders of the window into account
+    windowWidthCorrection = 0
     
-    // optional, sets the `.dmg` window width
-    windowWidth = 300
+    // optional, height correction of the `.dmg` window
+    // this may be needed if there is a background-image
+    // set which does not take the borders of the window into account
+    windowHeightCorrection = 22
 
     // optional, the size of the icons in the `.dmg`. Defaults to 128
     iconSize = 128
