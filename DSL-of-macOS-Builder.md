@@ -21,7 +21,7 @@ dmg {
     setupDarkBackground = "setup.png"
     
     // optional, the icon of the `.pkg` installer file
-    setupIcon = "setup.icns
+    setupIcon = "setup.icns"
     
     // a Java java.awt.Color Object - used as background color in the `.dmg` image
     backgroundColor = new java.awt.Color( 31, 31, 31);
