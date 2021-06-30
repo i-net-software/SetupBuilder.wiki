@@ -1,4 +1,4 @@
-The `dmg` task is responsible for building Debian packages using Setup Builder.
+The `dmg` task is responsible for building MacOS packages using Setup Builder.
 
 The following options are available to the `dmg` task:
 
