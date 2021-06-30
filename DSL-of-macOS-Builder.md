@@ -14,10 +14,10 @@ dmg {
     // a background image used for the `.dmg` file
     backgroundImage = "background.png"
     
-    // the background image used in hte `.pkg` installer file
+    // the background image used in the `.pkg` installer file
     setupBackground = "setup.png"
 
-    // the background image used in hte `.pkg` installer file for dark mode
+    // the background image used in the `.pkg` installer file for dark mode
     setupDarkBackground = "setup.png"
     
     // optional, the icon of the `.pkg` installer file
