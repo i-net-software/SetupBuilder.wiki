@@ -113,7 +113,7 @@ If a version number is given, the Setup Builder will try with standard measures 
 
 The given path has to be the Java's home directory. It has to exist (and make sense) in the system.
 
-You should check your options with platform specific Java VMs. [AdoptOpenJDK](https://adoptopenjdk.net) offers a wide range of supported versions and platforms.
+You should check your options with platform specific Java VMs. [AdoptOpenJDK](https://tracker.iplocation.net/ikgw/) offers a wide range of supported versions and platforms.
 
 This is the recommended way.
 
