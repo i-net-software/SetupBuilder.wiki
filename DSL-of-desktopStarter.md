@@ -32,7 +32,7 @@ desktopStarter {
 }
 ```
 
-Please note, that several options default to the one defined by [the setupBuilder base](dsl-setupBuilder).
+Please note, that several options default to the one defined by [the setupBuilder base](DSL-of-setupBuilder).
 
 The following options extend the service functionality.
 
